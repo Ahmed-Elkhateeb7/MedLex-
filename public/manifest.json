@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "MedLex — موسوعة ومترجم طبي",
+  "short_name": "MedLex",
+  "description": "موسوعة ومترجم طبي ثنائي اللغة (عربي–إنجليزي) تعمل بدون إنترنت عبر قاعدة البيانات المحلية.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "theme_color": "#0B8F4D",
+  "background_color": "#FFFFFF",
+  "categories": ["medical", "education", "reference"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
